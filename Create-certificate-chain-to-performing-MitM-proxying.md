@@ -1,4 +1,4 @@
-To setup nogotofail to run as mitm TLS server using a self-signed certificate two PEM files need to be created:
+Nogotofail can be configured to run as a man-in-the-middle (MitM) TLS. The method described here is using self-signed certificates and requires two certificate chain files (PEM format) to be created:
 - <b>ca-chain-cleartext.key.cert.pem</b>
 certificate chain file containing the two certificate public key files (root and intermediate) and the intermediate certificate private key (private key unencrypted).
 - <b>ca-chain.cert.pem</b>
